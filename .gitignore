@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.chrome-cdp-profile/
+.tmp-smoke-*/
+*.log
